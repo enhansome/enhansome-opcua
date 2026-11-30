@@ -49,8 +49,8 @@
                 "id": 623814733,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:44:51Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-30T21:44:37Z",
+                "open_issues": 9,
                 "owner": "umati",
                 "repo": "hackathon",
                 "stars": 3,
@@ -133,17 +133,22 @@
                     "archived": false,
                     "description": "Library for loading opc ua nodesets from xml and sorting the nodes",
                     "homepage": null,
-                    "id": 695775689,
+                    "id": 186399346,
                     "language": "C",
                     "license": "MPL-2.0",
-                    "last_commit": "2024-04-13T18:24:45Z",
-                    "open_issues": 0,
-                    "owner": "matkonnerth",
-                    "repo": "nodesetLoader",
-                    "stars": 2,
-                    "topics": []
+                    "last_commit": "2026-09-05T18:17:34Z",
+                    "open_issues": 1,
+                    "owner": "open62541",
+                    "repo": "open62541-nodeset-loader",
+                    "stars": 31,
+                    "topics": [
+                      "opc",
+                      "opc-ua",
+                      "opcua",
+                      "xml"
+                    ]
                   },
-                  "first_seen": "2026-08-28T20:48:51.280Z"
+                  "first_seen": "2026-11-30T22:20:56.142Z"
                 }
               ],
               "description": null,
@@ -219,8 +224,8 @@
                     "id": 51595028,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T16:46:52Z",
-                    "open_issues": 29,
+                    "last_commit": "2026-11-30T21:32:17Z",
+                    "open_issues": 37,
                     "owner": "OPCFoundation",
                     "repo": "UA-.NETStandard",
                     "stars": 2447,
@@ -267,7 +272,7 @@
                     "language": "C#",
                     "license": "Apache-2.0",
                     "last_commit": "2026-10-28T21:46:29Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "nauful",
                     "repo": "LibUA",
                     "stars": 347,
@@ -354,11 +359,11 @@
                     "id": 58208693,
                     "language": "Java",
                     "license": "EPL-2.0",
-                    "last_commit": "2026-11-29T17:23:05Z",
-                    "open_issues": 23,
+                    "last_commit": "2026-11-30T21:42:45Z",
+                    "open_issues": 15,
                     "owner": "eclipse-milo",
                     "repo": "milo",
-                    "stars": 1394,
+                    "stars": 1395,
                     "topics": [
                       "client",
                       "iec-62541",
@@ -395,11 +400,11 @@
                     "id": 143260613,
                     "language": "Python",
                     "license": "LGPL-3.0",
-                    "last_commit": "2026-11-28T18:56:14Z",
-                    "open_issues": 227,
+                    "last_commit": "2026-11-30T19:10:55Z",
+                    "open_issues": 228,
                     "owner": "FreeOpcUa",
                     "repo": "opcua-asyncio",
-                    "stars": 1521,
+                    "stars": 1522,
                     "topics": [
                       "asyncio",
                       "iec62541",
@@ -427,7 +432,7 @@
                     "open_issues": 428,
                     "owner": "FreeOpcUa",
                     "repo": "python-opcua",
-                    "stars": 1491,
+                    "stars": 1492,
                     "topics": [
                       "iec-62541",
                       "library",
@@ -484,7 +489,7 @@
                     "open_issues": 115,
                     "owner": "locka99",
                     "repo": "opcua",
-                    "stars": 579,
+                    "stars": 580,
                     "topics": [
                       "embedded",
                       "iec-62541",
@@ -537,8 +542,8 @@
                     "id": 142013463,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T12:21:27Z",
-                    "open_issues": 40,
+                    "last_commit": "2026-11-30T08:12:06Z",
+                    "open_issues": 41,
                     "owner": "gopcua",
                     "repo": "opcua",
                     "stars": 1081,
@@ -564,8 +569,8 @@
                     "id": 278507648,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T04:37:45Z",
-                    "open_issues": 6,
+                    "last_commit": "2026-11-30T02:38:08Z",
+                    "open_issues": 5,
                     "owner": "awcullen",
                     "repo": "opcua",
                     "stars": 118,
@@ -607,7 +612,7 @@
                 "open_issues": 58,
                 "owner": "FreeOpcUa",
                 "repo": "opcua-client-gui",
-                "stars": 676,
+                "stars": 677,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:48:51.280Z"
@@ -694,6 +699,27 @@
                 ]
               },
               "first_seen": "2026-08-28T20:48:51.280Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Voltrus OPC UA Explorer",
+              "description": "macOS client to browse, read, subscribe, trend and write, plus a local OPC UA server with device templates. [GPL-3.0]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Open-source industrial protocol tools: Modbus, BACnet, DNP3, EtherNet/IP, S7, OPC UA, MQTT and more",
+                "homepage": null,
+                "id": 1427873088,
+                "language": "Rust",
+                "license": "GPL-3.0",
+                "last_commit": "2026-11-27T09:50:27Z",
+                "open_issues": 0,
+                "owner": "VoltrusID",
+                "repo": "voltrus-explorers",
+                "stars": 1,
+                "topics": []
+              },
+              "first_seen": "2026-11-30T22:20:56.142Z"
             }
           ],
           "description": "Test Clients to check server implementations manually.",
@@ -817,6 +843,38 @@
                 ]
               },
               "first_seen": "2026-08-28T20:48:51.280Z"
+            },
+            {
+              "node_type": "item",
+              "title": "TrailSource",
+              "description": "Read-only adapter that records OPC UA values, address-space changes and connection gaps as hash-chained records and publishes them over MQTT. [Apache-2.0]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "What changed in my OPC UA data source? Read-only adapter that records every observation, address-space change, gap and restart as a verifiable Trail Evidence record over MQTT.",
+                "homepage": "https://github.com/RainerGewalt/trailsource#readme",
+                "id": 1443353266,
+                "language": "Go",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-24T17:59:48Z",
+                "open_issues": 0,
+                "owner": "RainerGewalt",
+                "repo": "trailsource",
+                "stars": 0,
+                "topics": [
+                  "audit-trail",
+                  "data-provenance",
+                  "docker",
+                  "evidence",
+                  "golang",
+                  "iiot",
+                  "industrial-automation",
+                  "mqtt",
+                  "opc-ua",
+                  "opcua"
+                ]
+              },
+              "first_seen": "2026-11-30T22:20:56.142Z"
             }
           ],
           "description": null,
@@ -890,7 +948,7 @@
                 "id": 751901471,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:27:05Z",
+                "last_commit": "2026-11-30T20:33:24Z",
                 "open_issues": 27,
                 "owner": "Trustpoint-Project",
                 "repo": "trustpoint",
@@ -935,11 +993,11 @@
             "id": 16153672,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T07:54:10Z",
-            "open_issues": 21,
+            "last_commit": "2026-11-30T21:51:52Z",
+            "open_issues": 20,
             "owner": "node-opcua",
             "repo": "node-opcua",
-            "stars": 1675,
+            "stars": 1677,
             "topics": [
               "cryptography",
               "cybersecurity",
@@ -975,11 +1033,11 @@
             "id": 58208693,
             "language": "Java",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-29T17:23:05Z",
-            "open_issues": 23,
+            "last_commit": "2026-11-30T21:42:45Z",
+            "open_issues": 15,
             "owner": "eclipse-milo",
             "repo": "milo",
-            "stars": 1394,
+            "stars": 1395,
             "topics": [
               "client",
               "iec-62541",
@@ -1013,7 +1071,7 @@
             "open_issues": 9,
             "owner": "Azure-Samples",
             "repo": "iot-edge-opc-plc",
-            "stars": 302,
+            "stars": 303,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.280Z"
@@ -1030,7 +1088,7 @@
             "id": 308618820,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T22:42:21Z",
+            "last_commit": "2026-11-30T15:47:58Z",
             "open_issues": 16,
             "owner": "umati",
             "repo": "Sample-Server",
@@ -1112,8 +1170,8 @@
             "id": 375278079,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:02:44Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-30T21:01:13Z",
+            "open_issues": 3,
             "owner": "umati",
             "repo": "Sample-Server-asyncio",
             "stars": 15,
@@ -1168,7 +1226,7 @@
             "id": 308618820,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T22:42:21Z",
+            "last_commit": "2026-11-30T15:47:58Z",
             "open_issues": 16,
             "owner": "umati",
             "repo": "Sample-Server",
@@ -1273,8 +1331,8 @@
             "id": 375278079,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:02:44Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-30T21:01:13Z",
+            "open_issues": 3,
             "owner": "umati",
             "repo": "Sample-Server-asyncio",
             "stars": 15,
@@ -1378,7 +1436,7 @@
             "id": 564042082,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T09:57:42Z",
+            "last_commit": "2026-11-30T18:37:01Z",
             "open_issues": 1,
             "owner": "umati",
             "repo": "UA-for-Industrial-Joining-Technologies",
@@ -1450,8 +1508,8 @@
             "id": 791736938,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:35:58Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-30T20:59:55Z",
+            "open_issues": 2,
             "owner": "AndreasHeine",
             "repo": "opcua-machinery-client",
             "stars": 5,
@@ -1479,6 +1537,34 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.280Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Voltrus SCADA",
+          "description": "Self-hosted SCADA in a single Rust binary: OPC UA, Modbus, S7, EtherNet/IP, DNP3 and BACnet/IP drivers, historian, dashboards and alarms. [AGPL-3.0]",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Open-source SCADA and industrial monitoring in a single Rust binary. Core of Voltrus SCADA (AGPL-3.0).",
+            "homepage": "https://voltrus.id/voltrus-scada",
+            "id": 1431245915,
+            "language": "Rust",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-11-30T11:50:40Z",
+            "open_issues": 1,
+            "owner": "VoltrusID",
+            "repo": "voltrus-scada",
+            "stars": 2,
+            "topics": [
+              "industrial-automation",
+              "iot",
+              "modbus",
+              "opcua",
+              "rust",
+              "scada"
+            ]
+          },
+          "first_seen": "2026-11-30T22:20:56.142Z"
         },
         {
           "node_type": "item",
@@ -1519,11 +1605,11 @@
             "id": 15333809,
             "language": "C",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-29T03:33:42Z",
-            "open_issues": 552,
+            "last_commit": "2026-11-30T14:12:13Z",
+            "open_issues": 568,
             "owner": "open62541",
             "repo": "open62541",
-            "stars": 3290,
+            "stars": 3291,
             "topics": [
               "c",
               "client",
@@ -1561,13 +1647,50 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.280Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Awesome Industrial Automation",
+          "description": "Curated list of open source software and resources for industrial automation, with sections on OPC UA stacks, tools and information models.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A curated list of open source software, protocols, standards and resources for industrial automation, PLCs, SCADA, IIoT and Industry 4.0.",
+            "homepage": "https://awesome-industrial.github.io/awesome-industrial-automation/",
+            "id": 1445501588,
+            "language": "Python",
+            "license": "CC0-1.0",
+            "last_commit": "2026-11-30T07:07:58Z",
+            "open_issues": 0,
+            "owner": "awesome-industrial",
+            "repo": "awesome-industrial-automation",
+            "stars": 6,
+            "topics": [
+              "awesome",
+              "awesome-list",
+              "iiot",
+              "industrial-automation",
+              "industrial-iot",
+              "industry-40",
+              "manufacturing",
+              "mes",
+              "modbus",
+              "mqtt",
+              "opc-ua",
+              "ot",
+              "plc",
+              "scada",
+              "unified-namespace"
+            ]
+          },
+          "first_seen": "2026-11-30T22:20:56.142Z"
         }
       ],
       "title": "Related Lists"
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:39:28.604Z",
+    "last_updated": "2026-11-30T22:20:56.142Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
@@ -1575,8 +1698,8 @@
       "id": 315988202,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-25T12:15:03Z",
-      "open_issues": 23,
+      "last_commit": "2026-11-30T10:18:58Z",
+      "open_issues": 17,
       "owner": "iswunistuttgart",
       "repo": "awesome-opcua",
       "stars": 158,
@@ -1586,7 +1709,7 @@
         "opcua"
       ]
     },
-    "original_repository_sha": "fcf59387a64c211c8264a831946e4a2b23823d73",
+    "original_repository_sha": "bf2409ed43e5d8b9de96bab9a22cd35a6d53e030",
     "enhanced_repository": "enhansome/enhansome-opcua",
     "enhanced_repository_description": null,
     "title": "Awesome OPC UA with stars"
